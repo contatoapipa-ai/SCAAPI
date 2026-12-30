@@ -532,6 +532,23 @@
   }
 },
 {
+  "model": "core.animal",
+  "pk": 35,
+  "fields": {
+    "especie": "GATO",
+    "nome": "Manguita",
+    "foto": "animals/animals/WhatsApp_Image_2026-12-30_at_16.35.34.jpeg",
+    "sexo": "FEMEA",
+    "esterilizacao": "NAO",
+    "nascimento": "2026-09-09",
+    "raca": "SRD",
+    "pelagem": "CURTA",
+    "status": "VIVO",
+    "adotado": false,
+    "adotante": null
+  }
+},
+{
   "model": "core.animalimage",
   "pk": 11,
   "fields": {
