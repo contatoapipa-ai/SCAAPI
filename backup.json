@@ -537,15 +537,15 @@
   "fields": {
     "especie": "GATO",
     "nome": "Manguita",
-    "foto": "animals/animals/WhatsApp_Image_2026-12-30_at_16.35.34.jpeg",
+    "foto": "animals/animals/animals/WhatsApp_Image_2026-12-30_at_16.35.34.jpeg",
     "sexo": "FEMEA",
     "esterilizacao": "NAO",
     "nascimento": "2026-09-09",
     "raca": "SRD",
     "pelagem": "CURTA",
     "status": "VIVO",
-    "adotado": false,
-    "adotante": null
+    "adotado": true,
+    "adotante": 6
   }
 },
 {
@@ -606,6 +606,17 @@
     "telefone": "86999862195",
     "endereco": "Rua Projetada 5727 Vale do Gavião",
     "criado_em": "2026-11-21T15:25:37.167Z"
+  }
+},
+{
+  "model": "core.adotante",
+  "pk": 6,
+  "fields": {
+    "nome": "Iva Sousa Amorim de Aandrade",
+    "email": "ivasousamorim@yahoo.com.br",
+    "telefone": "86999443167",
+    "endereco": "rua franscisco moura araujo 5233, novo horizonte",
+    "criado_em": "2026-12-30T19:39:04.567Z"
   }
 }
 ]
